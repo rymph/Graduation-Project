@@ -1,0 +1,9 @@
+*.pyc
+*.log
+log
+.env
+venv
+log.*
+*.ipynb
+.DS_Store
+*.json
