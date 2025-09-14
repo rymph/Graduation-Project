@@ -1,2 +1,2 @@
 # Graduation-Project
-blurred Graduation-Project
+blurred graduation project
